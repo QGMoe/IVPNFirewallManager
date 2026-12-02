@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<?import io.github.palexdev.materialfx.controls.MFXCheckbox?>
+<?import io.github.palexdev.materialfx.controls.MFXComboBox?>
+<?import io.github.palexdev.materialfx.controls.MFXScrollPane?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="top.qiguaideaaaa.ivpnfirewallmanager.ui.LogController">
+   <HBox alignment="CENTER_LEFT" prefHeight="45.0" spacing="5.0">
+      <children>
+         <HBox alignment="CENTER_LEFT" spacing="5.0" HBox.hgrow="ALWAYS">
+            <children>
+               <MFXComboBox fx:id="levelBox" alignment="CENTER" floatMode="BORDER" floatingText="%log.menu.logLevel" selectable="true" />
+               <MFXCheckbox fx:id="settingLevelPrefix" onAction="#onSettingShowLevelPrefixAction" selected="true" text="%log.menu.logPrefix" />
+            </children>
+         </HBox>
+         <HBox alignment="CENTER_RIGHT" spacing="5.0" HBox.hgrow="ALWAYS">
+            <children>
+               <MFXButton fx:id="settingLogClear" buttonType="RAISED" depthLevel="LEVEL3" onAction="#settingLogClearAction" text="%log.menu.setting.clearLog" />
+            </children>
+         </HBox>
+      </children>
+      <padding>
+         <Insets left="5.0" right="5.0" />
+      </padding>
+   </HBox>
+    <MFXScrollPane id="logPanelScroll" fitToHeight="true" fitToWidth="true" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" VBox.vgrow="ALWAYS">
+        <VBox.margin>
+            <Insets bottom="1.0" />
+        </VBox.margin>
+        <content>
+            <VBox fx:id="logPanel" prefHeight="200.0" prefWidth="100.0" />
+        </content>
+    </MFXScrollPane>
+</VBox>

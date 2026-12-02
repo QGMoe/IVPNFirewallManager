@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<?import io.github.palexdev.materialfx.controls.MFXScrollPane?>
+<?import io.github.palexdev.materialfx.controls.MFXToggleButton?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:id="vbox" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="291.0" prefWidth="409.0" spacing="20.0" stylesheets="@app.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="top.qiguaideaaaa.ivpnfirewallmanager.ui.MainController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <MenuBar>
+     <menus>
+       <Menu fx:id="menuApp" mnemonicParsing="false" text="%main.menu.app">
+         <items>
+           <MenuItem fx:id="menuAppExit" mnemonicParsing="false" onAction="#onExitMenuClick" text="%main.menu.app.exit" />
+         </items>
+       </Menu>
+         <Menu fx:id="menuSetting" mnemonicParsing="false" text="%main.menu.setting">
+           <items>
+               <Menu fx:id="languageMenuList" mnemonicParsing="false" text="%main.menu.setting.lang" />
+               <MenuItem fx:id="settingFirewall" disable="true" mnemonicParsing="false" onAction="#onSettingFirewallAction" text="%main.menu.setting.firewall" />
+           </items>
+         </Menu>
+         <Menu fx:id="menuHelp" mnemonicParsing="false" text="%main.menu.help">
+            <items>
+               <MenuItem fx:id="menuHelpLog" mnemonicParsing="false" onAction="#onLogMenuClick" text="%main.menu.help.log" />
+               <MenuItem fx:id="menuHelpAbout" mnemonicParsing="false" onAction="#onAboutMenuClick" text="%main.menu.help.about" />
+            </items></Menu>
+     </menus>
+   </MenuBar>
+   <MFXScrollPane fitToHeight="true" fitToWidth="true" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" VBox.vgrow="ALWAYS">
+      <content>
+         <VBox alignment="TOP_CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308">
+            <children>
+               <FlowPane alignment="CENTER" columnHalignment="CENTER">
+                  <children>
+                     <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                           <Image url="@homura.jpg" />
+                        </image>
+                     </ImageView>
+                     <VBox alignment="CENTER">
+                        <children>
+                           <MFXToggleButton id="managerButton" fx:id="managerButton" contentDisposition="TOP" onMouseReleased="#onIVPNManagerButtonPressed" text=" ">
+                              <font>
+                                 <Font name="Segoe UI" size="14.0" />
+                              </font>
+                           </MFXToggleButton>
+                           <Label fx:id="managerLabel" minHeight="36.0" prefHeight="36.0" text="%main.label.firewall" textAlignment="CENTER" textFill="#910000">
+                              <font>
+                                 <Font name="Segoe UI" size="14.0" />
+                              </font>
+                           </Label>
+                        </children>
+                     </VBox>
+                  </children>
+               </FlowPane>
+               <HBox alignment="CENTER">
+                  <children>
+                     <Label fx:id="ipFileLabel" text="%main.label.ipFileLabel">
+                        <font>
+                           <Font name="Segoe UI" size="14.0" />
+                        </font>
+                        <padding>
+                           <Insets right="10.0" />
+                        </padding>
+                     </Label>
+                     <MFXButton fx:id="fileChooseButton" buttonType="RAISED" contentDisplay="CENTER" depthLevel="LEVEL3" onMouseReleased="#onFileChooseButtonPressed" rippleAnimateShadow="true" text="%main.button.ipFileChooser" textAlignment="CENTER" HBox.hgrow="ALWAYS">
+                        <font>
+                           <Font name="Segoe UI" size="12.0" />
+                        </font></MFXButton>
+                  </children>
+                  <padding>
+                     <Insets bottom="10.0" top="10.0" />
+                  </padding>
+               </HBox>
+            </children>
+         </VBox>
+      </content>
+   </MFXScrollPane>
+</VBox>

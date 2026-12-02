@@ -1,0 +1,33 @@
+@import 'MFXColors.css';
+@import 'Common.css';
+.mfx-list-cell{
+    -mfx-cell-size: 60px;
+}
+#logPanelScroll {
+    -fx-background-radius: 10;
+    -fx-border-color: -mfx-red;
+    -fx-border-radius: 10;
+    -fx-padding: 2;
+}
+#logPanelScroll .virtual-flow {
+    -fx-background-color: transparent;
+}
+
+.mfx-toggle-button {
+    -fx-text-fill: -mfx-text-he;
+}
+
+.mfx-toggle-button .text {
+    -fx-font-smoothing-type: lcd;
+}
+
+#managerButton {
+    -mfx-main: -secondary-gradient;
+    -mfx-secondary: -common-gradient;
+    -fx-text-fill: #840000;
+}
+
+#managerButton .mfx-ripple-generator {
+    -mfx-ripple-color: -common-gradient;
+    -fx-opacity: 0.5;
+}

@@ -1,0 +1,8 @@
+rootProject.name = "IVPN_Firewall_Manager"
+
+include(':QiguaiLogger')
+include(':QiguaiBase')
+
+// Set a custom path for a project
+project(':QiguaiLogger').projectDir = new File(settingsDir, '../QiguaiLogger')
+project(':QiguaiBase').projectDir = new File(settingsDir, '../QiguaiBase')
